@@ -1,3 +1,7 @@
+// Motor stall detection - Wokwi simulation
+// A potentiometer stands in for the motor current (INA219 later).
+// The LED stands in for the motor: on = running, off = stalled.
+// Code outline and debugging help from Claude; I filled in and tested the code.
 const int POT_PIN = 34;
 const int MOTOR_PIN = 13;
 const int LIMIT_MA = 600;       // stall threshold
