@@ -60,6 +60,8 @@ Both sensors share one I²C bus (BME280 at address `0x77`, INA219 at `0x40`). Th
 - **24 Nov 2026** – Picked up the parts. Uploaded Blink to the real Feather ESP32 V2, then wrote my own `flash(int onTime)` function and for-loops to blink SOS in Morse code (started from the Arduino Blink example).
 
   <img src="docs/images/parts-unboxed.jpg" alt="Parts unboxed: Feather ESP32 V2, BME280, INA219, STEMMA QT cables and jumper wires" width="420">
+- **Nov–Dec 2026** – Soldered the headers on the Feather and INA219. Adapted a 3D enclosure model in Onshape: the first version was AI-generated, then I measured the parts, checked the fit and enlarged the battery pocket.
+- **Next** – Motor current monitor with stall detection (ESP32 + INA219 + motor driver).
 
 ## What I'm learning
 
