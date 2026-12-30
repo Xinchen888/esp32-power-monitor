@@ -61,6 +61,7 @@ Both sensors share one I²C bus (BME280 at address `0x77`, INA219 at `0x40`). Th
 
   <img src="docs/images/parts-unboxed.jpg" alt="Parts unboxed: Feather ESP32 V2, BME280, INA219, STEMMA QT cables and jumper wires" width="420">
 - **Nov–Dec 2026** – Soldered the headers on the Feather and INA219. Adapted a 3D enclosure model in Onshape: the first version was AI-generated, then I measured the parts, checked the fit and enlarged the battery pocket.
+- **30 Dec 2026** – Built and tested stall-detection logic in the Wokwi simulator ([project link](https://wokwi.com/projects/484826136076573697)), with a potentiometer standing in for motor current. It ignores the start-up surge and short spikes, and cuts the motor if the current stays above 600 mA for 200 ms.
 - **Next** – Motor current monitor with stall detection (ESP32 + INA219 + motor driver).
 
 ## What I'm learning
